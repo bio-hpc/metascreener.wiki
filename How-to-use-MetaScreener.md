@@ -33,7 +33,7 @@ Also, you can make a test for a specific option and software, for example:
 > ./sm.sh -test -o VS -s AD
 
 # Sequential Mode
-MetaScreener is intended for the Slurm queue manager, but it is also possible to run it on a regular computer by including the option "-se Y"
+MetaScreener is intended for the Slurm queue manager, but it is also possible to run it on a regular computer by including the option "-se Y."
 
 # Execution summary file.
 After running MetaScreener, a summary file with the following structure is generated:
@@ -65,6 +65,12 @@ After running MetaScreener, a summary file with the following structure is gener
 The optimal number of jobs can be calculated from the following formula:
 
 
-where time_experiment is the maximum time for each docking, n_experiment is the number of dockings to be performed, and max_time_job is the maximum execution time per job allowed by the supercomputer on which MetaScreener is running.
+, where _**time_experiment**_ is the maximum time for each docking, _**n_experiment**_ is the number of dockings to be performed, and _**max_time_job**_ is the maximum execution time per job allowed by the supercomputer on which MetaScreener is running.
 
 **time_experiment** can be set by the user, but its default value depends on the docking software you are running, all of them can be found in the following table: 
+
+|Software |default time_experiment (in seconds)|
+|---------|--------|
+|AD, DC   |900     |
+|LS       |2700    |
+|LF       |360     |
