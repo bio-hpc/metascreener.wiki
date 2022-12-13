@@ -74,4 +74,4 @@ The optimal number of jobs can be calculated from the following formula:
 |---------|--------|
 |AD, DC   |900     |
 |LS       |2700    |
-|LF       |360     |
+|LF       |3600    |
