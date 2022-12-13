@@ -26,11 +26,11 @@ MetaScreener has global help as well as individual help for specific programs:
 # Make a test
 To check that MetaScreener is working, you can run a small test on the login node of the supercomputer with:
 
-> ./sm.sh -test
+> ./ms.sh -test
 
 Also, you can make a test for a specific option and software, for example:
 
-> ./sm.sh -test -o VS -s AD
+> ./ms.sh -test -o VS -s AD
 
 # Sequential Mode
 MetaScreener is intended for the Slurm queue manager, but it is also possible to run it on a regular computer by including the option "-se Y."
