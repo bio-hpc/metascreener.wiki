@@ -9,7 +9,7 @@ When MetaScreener is executed, it will generate a directory tree where the root 
 * **molecules** → Program output usually pdb, mol2, sdf ...
 * **soft_out** → An output for program execution.
 * **jobs_out** → Screen output of the jobs.
-    * Numbered are computation jobs, e.g. 7598-7729.err 7598-7729.out
+    * Numbered are computation jobs, for example 7598-7729.err 7598-7729.out
     * [post.err | post.out ] → Output of the analysis phase. 
 
 At the end of the test, if the -hi y parameter is specified, graphs, session pymol, and tables will be generated and compressed into a tar.gz with the nomenclature:
