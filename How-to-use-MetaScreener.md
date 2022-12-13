@@ -64,7 +64,7 @@ After running MetaScreener, a summary file with the following structure is gener
 # Number of jobs.
 The optimal number of jobs can be calculated from the following formula:
 
-![jobs](https://user-images.githubusercontent.com/93654408/207267769-bb384d31-4b6d-4755-bc95-ef5162bb4cff.png)
+![jobs](https://user-images.githubusercontent.com/93654408/207268874-49bc0e73-a626-4434-a697-7246c09d86d1.jpg)
 
 , where _**time_experiment**_ is the maximum time for each docking, _**n_experiment**_ is the number of dockings to be performed, and _**max_time_job**_ is the maximum execution time per job allowed by the supercomputer on which MetaScreener is running.
 
