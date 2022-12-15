@@ -97,3 +97,7 @@ MetaScreener is a program that, when it finishes the calculations using a job wi
 * **-e**: ONLY BD; Calculates the distance between the centre of the original ligand and the centre of the docking ligand; Default: n.
 * **-d**: Debug level; Default: 0 (off).  
 
+# Error debugging
+To check if MetaScreener has finished successfully, you can do the following:
+* Check error output: Look at all .err files in the jobs_out folder (_post.err_ is for results analysis). Here you could detect errors related to MetaScreener, _Slurm_ configuration (memory, time, cores, ...) or Singularity.
+* Check software output: Look at all .ucm files in the soft_out folder. Here you could detect errors related to some input parameters, such as the protein, the ligand or the docking coordinates.
