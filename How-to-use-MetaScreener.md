@@ -39,8 +39,6 @@ MetaScreener is intended for the Slurm queue manager, but it is also possible to
 After running MetaScreener, a summary file with the following structure is generated:
 * **LigandIn** → Input ligand
 * **ReceptorIn** → Input protein
-* **protocolProtIn** → Protocol used for the protein
-* **protocolLigIn** → Protocol used for the ligand
 * **X, Y, Z** → Docking coordinates
 * **Grid** → Indicates whether or not a grid is being used (Y/N)
 * **SizeGridX, SizeGridY, SizeGridZ** → Size of the generated grid
