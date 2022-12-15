@@ -7,6 +7,7 @@
 * [Results analysis](https://github.com/bio-hpc/metascreener/wiki/How-to-use-MetaScreener#results-analysis)
   * [Mandatory options](https://github.com/bio-hpc/metascreener/wiki/How-to-use-MetaScreener#mandatory-options)
   * [Optional options](https://github.com/bio-hpc/metascreener/wiki/How-to-use-MetaScreener#optional-options)
+* [Error debugging](https://github.com/bio-hpc/metascreener/wiki/How-to-use-MetaScreener#error-debugging)
 
 [Techniques](https://github.com/bio-hpc/metascreener/wiki/Techniques)
 * [Virtual screening](https://github.com/bio-hpc/metascreener/wiki/Techniques#virtual-screening)
