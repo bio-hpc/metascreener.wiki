@@ -100,4 +100,10 @@ MetaScreener is a program that, when it finishes the calculations using a job wi
 # Error debugging
 To check if MetaScreener has finished successfully, you can do the following:
 * Check error output: Look at all .err files in the jobs_out folder (_post.err_ is for results analysis). Here you could detect errors related to MetaScreener, _Slurm_ configuration (memory, time, cores, ...) or Singularity.
-* Check software output: Look at all .ucm files in the soft_out folder. Here you could detect errors related to some input parameters, such as the protein, the ligand or the docking coordinates.
+* Check software output: Look at all .ucm files in the soft_out folder. Here you could detect errors related to input parameters, such as the protein, the ligand or the docking coordinates.
+
+# Singularity
+MetaScreener works using a singularity image, thus ensuring that it runs on any machine.
+
+[Here](https://github.com/bio-hpc/metascreener/blob/main/singularity/metascreener.def) is the configuration file for the singularity image; if any new libraries are needed, they can be recompiled. To recompile the image, you need to use a machine with administrator permissions and the following command:
+> sudo singularity build ubuntu.simg ubuntu.def 
