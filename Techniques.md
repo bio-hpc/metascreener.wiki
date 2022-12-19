@@ -10,7 +10,7 @@ Some examples of use with MetaScreener with different software:
 > ./sm.sh -t targets/test/1le0.mol2 -q queries/test/ -o VS -s LF -j 1 -hi y -x -3 -y 10 -z 1
 
 ## Virtual Screening with LS\*
-> ./sm.sh -t targets/test/pharm_ligandbased1_jak1.pml -s LS -q queries/test/minilib_vp.ldb/  -o VSB -j 1
+> ./sm.sh -t targets/test/ibuprofen.pmz -s LS -q queries/test/test.ldb/  -o VSB -j 1
 
 ## Virtual Screening with DC\*
 > ./ms.sh -t DB_514_mol_v2_all_name.csv  -s DC -q targets/test/dragon/ -o VS -j 10
