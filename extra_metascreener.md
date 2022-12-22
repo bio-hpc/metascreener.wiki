@@ -42,3 +42,36 @@ Define salt remover and use it with all mol2 files in the indicated path.
 For example: 
 
 `./MetaScreener/extra_metascreener/convert/fragment_mol2/fragment_mol2.sh -d queries/test/ -m Na`
+
+# extra_metascreener/launchers
+
+## launcher_bd.sh: 
+
+Launch Blind Dockings with AutoDock Vina or Lead Finder from protein and ligand directories.
+
+* -t → Folder with proteins. 
+* -q → Folder with ligands. 
+* -s → Available Software [ AD | LF ] 
+* -qu → Partition for the resource allocation. 
+* -j → Number of jobs per execution. 
+
+For example:
+
+`./MetaScreener/extra_metascreener/launchers/launcher_bd.sh -t targets/test/ -q queries/test/  -s LF -qu standard`
+
+## launcher_ls.sh: 
+
+Launch virtual screening with LigandScout for 0 to some omitted features (default 0 to 5).
+
+* -t → Folder with .pmz files. 
+* -l → Folder where the library is. 
+* -qu → Partition for the resource allocation. 
+* -AS → Lower stop of -a parameter. 
+* -AE → Upper stop of -a parameter. 
+* -TT → Time for LigandScout. 
+* -j → Number of job per execution. 
+
+For example:
+
+`./MetaScreener/extra_metascreener/launchers/launcher_ls.sh -t targets/test/ -l queries/test/ -qu ladon`
+
