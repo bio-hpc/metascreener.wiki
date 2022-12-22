@@ -1,0 +1,44 @@
+It is a directory containing several util scripts such as preparing input data, launching multiple MetaScreener executions or results consensus.
+
+These scripts require several libraries for their correct performance, so it is recommended to use these python scripts with the metascreener singularity image "metascreener/singularity/metascreener.simg". 
+For instance:
+
+> singularity exec singularity/metascreener.simg python MetaScreener/extra_metascreener/convert/conv_to.py
+
+In case of not running from /home, using the --bind option is recommended.
+For instance:
+
+> singularity exec --bind $PWD singularity/metascreener.simg python MetaScreener/extra_metascreener/convert/conv_to.py
+
+# extra_metascreener/convert
+
+## conv_to.py*
+<sub><sup>*Requires ChemAxom for mol2 conversions.<sub><sup>
+
+Convert molecule folders between sdf, pdb, pdbqt and mol2 formats.
+
+positional arguments:
+
+  * folder_in → molecule folder
+  * {mol2,pdbqt,sdf,pdb} → Input extension [ mol2 | pdbqt | sdf | pdb ]
+  * {mol2,pdbqt,sdf,pdb} → Output extension [ mol2 | pdbqt | sdf | pdb ]
+
+optional arguments:
+  * -h, --help → show this help message and exit
+  * -t TIME, --time TIME → Set time limit for each conversion. 
+
+For example:
+
+`singularity exec --bind $PWD singularity/metascreener.simg python MetaScreener/extra_metascreener/convert/conv_to.py queries/test/ mol2 pdb`
+
+## fragment_mol2/saltRemover.py*
+<sub><sup>*Requires ChemAxom for mol2 conversions.<sub><sup>
+
+Define salt remover and use it with all mol2 files in the indicated path.
+
+* -d → Path with mol2 files
+* -m → Define salt remover by adding molecules to Cl,Br. Enter separated by commas and without white spaces. Default [Cl,Br].
+
+For example: 
+
+`./MetaScreener/extra_metascreener/convert/fragment_mol2/fragment_mol2.sh -d queries/test/ -m Na`
