@@ -75,3 +75,14 @@ For example:
 
 `./MetaScreener/extra_metascreener/launchers/launcher_ls.sh -t targets/test/ -l queries/test/ -qu ladon`
 
+# extra_metascreener/utils
+
+## distance_ligand_point-py
+
+Calculate the distance between a ligand and a point.
+
+* 1º ligand in pdb, pdbqt or mol2 format
+* 2º point separated by commas 
+
+For example: 
+`singularity exec --bind $PWD singularity/metascreener.simg python MetaScreener/extra_metascreener/utils/distance_ligand_point.py queries/test/GLA.mol2 2,3,1`
