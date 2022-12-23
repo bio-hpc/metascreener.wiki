@@ -77,7 +77,7 @@ For example:
 
 # extra_metascreener/results
 
-# analyze_residues_plip.py
+## analyze_residues_plip.py
 
 Look for a list of residues in MetaScreener's finished executions.
 
