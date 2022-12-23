@@ -87,10 +87,24 @@ Positional arguments:
 * input gap → Number to add to the input position.
 * output gap → Number to add to the output position. 
 
-
 For example:
 
 `singularity exec --bind $PWD singularity/metascreener.simg python MetaScreener/extra_metascreener/results/analyze_residues_plip.py BD_AD_1le0_GLA_ TRP_2:TRP_9`
+
+## consensus.sh
+Make a consensus of multiple executions of MetaScreener.
+
+* -o → Option [ BD | VS | LS ]. 
+* -f → String with folder list or folder prefix (only LS). 
+* -r → Receptor (necesary for VS and BD). 
+* -c → Cutoff (only LS [0-1]). 
+*-out → Folder output Don't use the name with "_". Necessary for VS and BD. 
+* -cl → String with options to launch in the cluster. For example: "-p standard --time 5:00:00 ..." 
+* -h → Print help 
+
+For example:
+
+`./MetaScreener/extra_metascreener/results/consensus.sh -o BD -f BD_*_1le0_GLA_ -r queries/test/GLA.pdb -out BD`
 
 # extra_metascreener/utils
 
