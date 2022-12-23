@@ -1,6 +1,6 @@
 It is a directory containing several util scripts such as preparing input data, launching multiple MetaScreener executions or results consensus.
 
-These scripts require several libraries for their correct performance, so it is recommended to use these python scripts with the metascreener singularity image "metascreener/singularity/metascreener.simg". 
+These scripts require several libraries for their correct performance, so using these python scripts with the metascreener singularity image "metascreener/singularity/metascreener.simg" is recommended. 
 For instance:
 
 > singularity exec singularity/metascreener.simg python MetaScreener/extra_metascreener/convert/conv_to.py
@@ -17,13 +17,13 @@ For instance:
 
 Convert molecule folders between sdf, pdb, pdbqt and mol2 formats.
 
-positional arguments:
+Positional arguments:
 
   * folder_in → molecule folder
   * {mol2,pdbqt,sdf,pdb} → Input extension [ mol2 | pdbqt | sdf | pdb ]
   * {mol2,pdbqt,sdf,pdb} → Output extension [ mol2 | pdbqt | sdf | pdb ]
 
-optional arguments:
+Optional arguments:
   * -h, --help → show this help message and exit
   * -t TIME, --time TIME → Set time limit for each conversion. 
 
@@ -37,7 +37,7 @@ For example:
 Define salt remover and use it with all mol2 files in the indicated path.
 
 * -d → Path with mol2 files
-* -m → Define salt remover by adding molecules to Cl,Br. Enter separated by commas and without white spaces. Default [Cl,Br].
+* -m → Define salt remover by adding molecules to Cl, Br. Enter separated by commas and without white spaces. Default [Cl, Br].
 
 For example: 
 
@@ -69,11 +69,28 @@ Launch virtual screening with LigandScout for 0 to some omitted features (defaul
 * -AS → Lower stop of -a parameter. 
 * -AE → Upper stop of -a parameter. 
 * -TT → Time for LigandScout. 
-* -j → Number of job per execution. 
+* -j → Number of jobs per execution. 
 
 For example:
 
-`./MetaScreener/extra_metascreener/launchers/launcher_ls.sh -t targets/test/ -l queries/test/ -qu ladon`
+`./MetaScreener/extra_metascreener/launchers/launcher_ls.sh -t targets/test/ -l queries/test/ -qu standard`
+
+# extra_metascreener/results
+
+# analyze_residues_plip.py
+
+Look for a list of residues in MetaScreener's finished executions.
+
+Positional arguments:
+* prefix | folder → Folder or prefix of the finished MetaScreener executions.
+* residues [ all | VAL_293:TYR_299:THR_305:SER_300:PHE_306:PHE_301:PHE_298:PHE_289:MET_304:LYS_297:LYS_291:ILE_302:HIS_303:GLU_296:GLU_292:GLN_307:GLN_290:CYS_295:ASP_294 ] → list of residues to search.
+* input gap → Number to add to the input position.
+* output gap → Number to add to the output position. 
+
+
+For example:
+
+`singularity exec --bind $PWD singularity/metascreener.simg python MetaScreener/extra_metascreener/results/analyze_residues_plip.py BD_AD_1le0_GLA_ TRP_2:TRP_9`
 
 # extra_metascreener/utils
 
@@ -81,8 +98,10 @@ For example:
 
 Calculate the distance between a ligand and a point.
 
-* 1º ligand in pdb, pdbqt or mol2 format
-* 2º point separated by commas 
+Positional arguments:
+
+* Ligand in pdb, pdbqt or mol2 format.
+* Point separated by commas.
 
 For example: 
 `singularity exec --bind $PWD singularity/metascreener.simg python MetaScreener/extra_metascreener/utils/distance_ligand_point.py queries/test/GLA.mol2 2,3,1`
