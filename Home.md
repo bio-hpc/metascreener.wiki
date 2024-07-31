@@ -15,6 +15,9 @@
   * [Virtual Screening with LF](https://github.com/bio-hpc/metascreener/wiki/Techniques#virtual-screening-with-lf)
   * [Virtual Screening with LS](https://github.com/bio-hpc/metascreener/wiki/Techniques#virtual-screening-with-ls)
   * [Virtual Screening with DC](https://github.com/bio-hpc/metascreener/wiki/Techniques#virtual-screening-with-dc)
+  * [Virtual Screening with EO](https://github.com/bio-hpc/metascreener/wiki/Techniques#virtual-screening-with-eo)
+  * [Virtual Screening with RC](https://github.com/bio-hpc/metascreener/wiki/Techniques#virtual-screening-with-rc)
+
 * [Blind docking](https://github.com/bio-hpc/metascreener/wiki/Techniques#blind-docking)
   * [Blind docking with AD](https://github.com/bio-hpc/metascreener/wiki/Techniques#blind-docking-with-ad)
   * [Blind docking with LF](https://github.com/bio-hpc/metascreener/wiki/Techniques#blind-docking-with-lf)
