@@ -15,6 +15,11 @@ Some examples of use with MetaScreener with different software:
 ## Virtual Screening with DC\*
 > ./ms.sh -t DB_514_mol_v2_all_name.csv  -s DC -q targets/test/dragon/ -o VS -j 10
 
+## Virtual Screening with EO\*
+> ./ms.sh -t targets/test/1le0.mol2 -s EO -q queries/test -o VS -j 1
+
+## Virtual Screening with RC\*
+> ./ms.sh -t targets/test/1le0.mol2 -s RC -q queries/test -o VS -j 1
 
 # Blind docking
 Blind Docking, or BD, consists of dockings across the protein surface, after which the results are clustered and sorted into pymol plots and sessions.
